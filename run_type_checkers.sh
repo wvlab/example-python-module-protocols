@@ -1,0 +1,9 @@
+#!/bin/env bash
+echo "---MYPY---"
+mypy .
+echo "--PYRIGHT-"
+pyright .
+echo "--PYREFLY-"
+pyrefly check
+echo "----TY----"
+ty check

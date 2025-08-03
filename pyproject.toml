@@ -1,0 +1,20 @@
+[project]
+name = "example-module-protocols"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ty",
+]
+
+[dependency-groups]
+dev = [
+    "basedpyright>=1.31.0",
+    "mypy>=1.17.1",
+    "pyrefly>=0.26.1",
+    "ty>=0.0.1a16",
+]
+
+[tool.uv.sources]
+ty = { git = "https://github.com/astral-sh/ty" }
